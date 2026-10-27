@@ -1,0 +1,257 @@
+        <!--<input id="product" placeholder="상품명 입력"/> 
+        <button id="submit">주문</button>
+        <div id="output"></div>-->
+
+        <input id="result"/>
+        <div>
+            <button id="num1">1</button>
+            <button id="num2">2</button>
+            <button id="num3">3</button>
+        </div>
+
+<script>
+    //1.
+    // document.write(parseInt(parseInt(prompt("원화 액수 입력")) / 1383) + '달러');
+    // let a = parseInt(prompt("원화 액수 입력"));
+    // let b = parseInt(a);
+    // let c = parseInt(a / 1383);
+    // let d = parseInt(a % 1383);
+    // document.write(c + '달러' + d + '원');
+
+    //2.
+    // document.getElementById('submit').addEventListener("click", ()=>{
+    //     let score = document.getElementById('score').value;
+    //     document.getElementById('output').innerText = score + "점";
+    // });
+
+    //3.
+    // let condition = true;
+    // if(condition) {
+    //     console.log('Hello, if!');
+    // }
+    // if(0) {
+    //     console.log('Hello, if!');
+    // }
+
+    //4.
+    // document.getElementById('submit').addEventListener("click", ()=>{
+    //     let score = document.getElementById('score').value;
+    //     if(score >= 0 && score <= 100) {
+    //         if(score >= 70) {
+    //             document.getElementById('output').innerText = "합격";
+    //         } else {
+    //             document.getElementById('output').innerText = "불합격";
+    //         }    
+    //     } else {
+    //         document.getElementById('output').innerText = "올바른 점수를 입력하세요";
+    //     }
+    // });
+
+    //5.
+    // document.getElementById('submit').addEventListener("click", ()=>{
+    //     let score = document.getElementById('score').value;
+    //     switch(parseInt(score / 10)) {
+    //         case 10:
+    //         case 9:
+    //             document.getElementById('output').innerText = "A";
+    //             break;
+    //         case 8:
+    //             document.getElementById('output').innerText = "B";
+    //             break;
+    //         case 7:
+    //             document.getElementById('output').innerText = "C";
+    //             break;
+    //         case 6:
+    //             document.getElementById('output').innerText = "D";
+    //             break;
+    //         default:
+    //             document.getElementById('output').innerText = "F";
+    //     }
+    // });
+
+    //6.
+    // let i = 1;
+    // while(i <= 100) {
+    //     console.log('Hello, while!');
+    //     i++
+    // }
+
+    //7.
+    // let tmp = '';
+    // for(let i = 1; i <= 100; i++) {
+    //     tmp = tmp + '*';
+    //     // console.log('Hello, While!')
+    // }
+    // console.log(tmp);
+
+    //8.
+    //document.getElementById('submit')/addEventListener("click", ()=>{
+    //     let num = document.getElementById('score').value;
+    //     let i = 1;
+    //     while(i <= num) {
+    //         console.log('test');
+    //         i++
+    //     }
+    // });
+
+    //9.
+    // document.getElementById('submit').addEventListener("click", ()=>{
+    //     let num = document.getElementById('length').value;
+    //     let tmp = '';
+    //     for(let i = 0; i < num; i++) {
+    //         tmp += '*';
+    //     }
+    //     document.getElementById('output').innerText = tmp;
+    // });
+
+    //10.
+    // const answer = 74
+    // document.getElementById('submit').addEventListener("click", ()=>{
+    //     let num = parseInt(document.getElementById('num').value);
+    //     if(num >= 1 && num <= 100) {
+    //         if (num > answer) {
+    //             document.getElementById('output').innerText = 'down';
+    //         } else if (num < answer) {
+    //             document.getElementById('output').innerText = 'up';
+    //         } else {
+    //             document.getElementById('output').innerText = '정답';
+    //         }
+    //     } else {
+    //         document.getElementById('output').innerText = '1~100사이 숫자만 입력';
+    //     }
+    // });
+
+    //11.
+    // const answer = 74;
+    // document.getElementById('submit').addEventListener("click", () => {
+    //     let num = parseInt(document.getElementById('num').value);
+    //     if (num >= 1 && num <= 100) {
+    //         if (num > answer) {
+    //             document.getElementById('output').innerText = 'down';
+    //         } else if (num < answer) {
+    //             document.getElementById('output').innerText = 'up';
+    //         } else {
+    //             document.getElementById('output').innerText = '정답';
+    //         }
+    //     } else {
+    //         document.getElementById('output').innerText = '1~100사이 숫자만 입력';
+    //     }
+    // });
+
+    //12.
+    // document.getElementById('submit').addEventListener("click", () => {
+    //     let num = parseInt(document.getElementById('num').value);
+    //     let tmp = '';
+    //     for(let i = 0; i < num; i++) {
+    //         for(let j = 0; j < i+1; j++) {
+    //             tmp += '*';
+    //         }
+    //         tmp += '\n'
+    //     }
+    //     document.getElementById('output').innerText = tmp;
+    // });
+    
+    //13.
+    // const array = [];
+    // document.getElementById('submit').addEventListener("click", () => {
+    //     let num = parseInt(document.getElementById('num').value);
+    //     if(!array.includes(num)) {
+    //         array.push(num)
+    //     }
+    //     document.getElementById('output').innerText = array.join(',');
+    // });
+
+    //14.
+    // const array = ['신창', '천안', '두정', '성환', 
+    //             '평택', '서정리', '오산', '병점', '수원'];
+    // let num1 = ''
+    // let num2 = ''
+    // let result = ''
+    // let newArr = []
+    // document.getElementById('submit').addEventListener("click", () => {
+    //     let start = document.getElementById('start').value;
+    //     let finish = document.getElementById('finish').value;
+    //     if(array.includes(start) && array.includes(finish)) {
+    //         num1 = array.indexOf(start);
+    //         num2 = array.lastIndexOf(finish);
+    //         result = num2 - num1;
+    //         if (result < 0) {
+    //             result = -result;
+    //         }
+    //         if(num1 < num2) {
+    //             newArr = array.slice(num1, num2+1);
+    //         } else {
+    //             newArr = array.slice(num2, num1+1);
+    //             newArr.reverse()
+    //         }
+    //         document.getElementById('output').innerText = result + '구간\n' + newArr.join('-');
+    //     } else {
+    //         document.getElementById('output').innerText = '존재하지 않는 역입니다.';
+    //     }
+    // });
+    
+//15.
+//    let arr = [];
+//    document.getElementById('submit').addEventListener("click", () => {
+//        let product = document.getElementById('product').value;
+//        if(!arr.includes(product)) {
+//            arr.push(product);
+//            document.getElementById('output').innerText = arr.join(',');
+//        } else {
+//            document.getElementById('output').innerText = "상품이 이미 담겨있습니다.";
+//        }
+//     });
+
+//16.
+    // document.getElementById('submit').addEventListener("click", ()=>{
+    //     //let num1 = parseInt(document.getElementById('num1').value);
+    //     //let num2 = parseInt(document.getElementById('num2').value);
+    //     //let num1 = Number(document.getElementById('num1').value);
+    //     //let num2 = Number(document.getElementById('num2').value);
+    //     let num1 = document.getElementById('num1').value;
+    //     let num2 = document.getElementById('num2').value;
+    //     document.getElementById('result').value = num1 - num2;
+    // });
+
+    //17.
+    // const greetingMsg = (msg) => {
+    //     return (name) => {
+    //         return `${msg}! ${name}`;
+    //     }
+    // }
+    // const hiKorean = greetingMsg("안녕하세요");
+    // const hiEnglish = greetingMsg("Hello");
+    // const hiChinese = greetingMsg("Ni hao");
+    // console.log(hiKorean("홍길동"));
+    // console.log(hiEnglish("홍길동"));
+    // console.log(hiChinese("홍길동"));
+
+    //18.
+    const makeFunction = function (num) {
+        return () => {
+            document.getElementById('result').value = num;
+        }
+    }
+
+    const greetingMsg = (msg) => {
+        return (name) => {
+            return `${msg}! ${name}`;
+        }
+    }
+    const hiKorean = greetingMsg("안녕하세요");
+    const hiEnglish = greetingMsg("Hello");
+    const hiChinese = greetingMsg("Ni hao");
+
+    document.getElementById('num1').addEventListener("click", makeFunction(1), ()=>{
+        document.getElementById('result').innerText = 'test'
+    });
+
+    document.getElementById('num2').addEventListener("click", ()=>{
+        document.getElementById('result').value;
+    });
+
+    document.getElementById('num3').addEventListener("click", ()=>{
+        document.getElementById('result').value;
+    });
+    
+</script>

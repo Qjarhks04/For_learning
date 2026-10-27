@@ -1,0 +1,49 @@
+1~100 사이 값 입력 : <input id="num"><button id="submit1">제출1</button><button id="submit2">제출2</button>
+<div id="output1"></div>
+<div id="output2"></div>
+
+<script>
+
+    document.getElementById("submit1").addEventListener('click', () => {
+    let num = parseInt(document.getElementById("num").value);
+    if (num >= 1 && num <= 100) {
+        let count = 0;
+        for (let i = 1; i <= 100; i++) {
+            count++;
+            if (i === num) {
+                document.getElementById("output1").innerText = 
+                    `정답: ${i}, ${count}번 시도 끝에 찾음`;
+                break;
+            }
+        }
+    } else {
+        document.getElementById("output1").innerText = "1~100 사이의 숫자만 입력";
+    }
+    });
+
+    document.getElementById("submit2").addEventListener('click', ()=> {
+        const num = parseInt(document.getElementById("num").value);
+
+        if(1 <= num && num <= 100) {
+            let min = 1;
+            let max = 100;
+            let count = 0;
+            let guess = 0;
+
+            while(min <= max) {
+                count++;
+                guess = parseInt((min + max) / 2);
+                if(num == guess) {
+                    document.getElementById("output2").innerText = `정답은 : ${num}, ${count}번 시도 끝에 찾음`;
+                    break;
+                } else if(guess > num) {
+                    min -= 1;
+                } else {
+                    max -= 1;
+                }
+            }
+        } else {
+            document.getElementById("output2").innerText = "1~100 사이의 숫자만 입력";
+        }  
+    });
+</script>

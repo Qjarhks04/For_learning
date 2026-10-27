@@ -1,0 +1,12 @@
+<div id="result"></div><button id="submit">클릭</button>
+
+<script>
+    let str = prompt("문자열 입력");
+    //document.getElementById("result").innerText = str;
+
+    document.getElementById("submit").addEventListener('click', () => {
+        document.getElementById("result").innerText = str;
+        str = str.slice(1).concat(str[0]);
+    });
+
+</script>

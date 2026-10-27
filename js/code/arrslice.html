@@ -1,0 +1,27 @@
+출발역 : <input id="start"> 도착역 : <input id="finish"><button id="submit">클릭</button>
+<div id="output"></div>
+
+<script>
+    document.getElementById("submit").addEventListener('click', () => {
+        const start = document.getElementById("start").value;
+        const finish = document.getElementById("finish").value;
+        let arr = ['천안', '두정', '성환', '평택', '오산', '수원', '안양', '구로'];
+        if(arr.includes(start) && arr.includes(finish)) {
+            let num1 = arr.indexOf(start);
+            let num2 = arr.indexOf(finish);
+            let num = num1 - num2;
+            let route = [];
+            if(num < 0) {
+                route = arr.slice(num1, num2 + 1);
+                num = -num;
+            } else {
+                route = arr.slice(num2, num1 + 1).reverse();
+            }
+            document.getElementById("output").innerText = `${start}부터 ${finish}까지는 ${num}구간\n ${route}`;
+        } else {
+            document.getElementById("output").innerText = "존재하지 않는 역, 다시 입력하시오."
+        }
+
+    });
+
+</script>

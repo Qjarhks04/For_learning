@@ -1,0 +1,43 @@
+<input id="length"><button id="submit1">피라미드1</button><button id="submit2">피라미드2</button><button id="submit3">피라미드3</button>
+<pre id="output">이곳에 출력</pre>
+
+<script>
+    document.getElementById("submit1").addEventListener('click', () => {
+        let length = parseInt(document.getElementById("length").value);
+        let tmp = '';
+        for(let i = 0; i < length; i++) {
+            for(let j = 0; j < i + 1; j++) {
+                tmp += '*';
+            }
+            tmp += '\n';
+        }
+        document.getElementById("output").innerText = tmp;
+    });
+
+    document.getElementById("submit2").addEventListener('click', () => {
+        let length = parseInt(document.getElementById("length").value);
+        let tmp = '';
+        for(let i = length; i > 0; i--) {
+            for(let j = 0; j < i; j++) {
+                tmp += '*';
+            }
+            tmp += '\n';
+        }
+        document.getElementById("output").innerText = tmp;
+    });
+
+    document.getElementById("submit3").addEventListener('click', () => {
+        let length = parseInt(document.getElementById("length").value);
+        let tmp = '';
+        for(let i = 0; i < length; i++) {
+            for (let j = 0; j < length - 1 - i; j++) {
+                tmp += ' ';
+            }
+            for (let k = 0; k < 2 * i + 1; k++) {
+                tmp += '*';
+            }
+            tmp += '\n';
+        }
+        document.getElementById("output").innerText = tmp;
+    });
+</script>

@@ -1,0 +1,10 @@
+초기값 : <div id="output1"></div>
+처리후 : <div id="output2"></div>
+
+<script>
+    str = "사과,포도,복숭아,배,사과,키위,포도,오렌지,배";
+    document.getElementById("output1").innerText = str;
+
+    let test = Array.from(new Set(str.split(',')));
+    document.getElementById("output2").innerText = test;
+</script>
