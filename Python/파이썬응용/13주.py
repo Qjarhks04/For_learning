@@ -22,4 +22,4 @@ avg_df1.rename(columns={'몸무게':'평균 몸무게'}, inplace=True)
 std_df1 = df1.groupby(by=['나이'], as_index=False)['몸무게'].std()
 std_df1.rename(columns={'몸무게':'편차 몸무게'}, inplace=True)
 
-new_df = merge(avg_df1, std_df1)
+new_df = pd.merge(avg_df1, std_df1)

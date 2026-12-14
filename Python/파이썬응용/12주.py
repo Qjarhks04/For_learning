@@ -26,5 +26,5 @@ read_menu['샷추가'] = '1/2'
 read_menu
 
 # 1-6 Espresso 상품을 삭제후 결과를 보여라
-read_menu = read_menu.drop(2)
+read_menu = read_menu[read_menu['상품명'] != 'Espresso']
 read_menu
