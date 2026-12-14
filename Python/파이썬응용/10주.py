@@ -25,11 +25,17 @@ df_dict = pd.DataFrame(data_dict)
 # 1-3 위 3개의 데이터 프레임을 time1.csv, time2.csv,만들고
 # 이를 불러와서 화면에 나타내라
 
+temp_df = temp.reset_index()
+temp_df.columns = ['월', '평균온도']
+
+temp_df.to_csv('./temp.csv', header=True, index=False, encoding='utf-8')
 df_list.to_csv('./time1.csv', header=True, index=False, encoding='utf-8')
 df_dict.to_csv('./time2.csv', header=True, index=False, encoding='utf-8')
 
+result_temp = pd.read_csv('./temp.csv', sep=',')
 read_time1 = pd.read_csv('./time1.csv', sep=',')
 read_time2 = pd.read_csv('./time2.csv', sep=',')
 
+print(result_temp)
 print(read_time1)
 print(read_time2)
