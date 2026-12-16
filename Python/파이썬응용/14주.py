@@ -9,7 +9,7 @@ menu1 = pd.DataFrame(menu_data, columns=cols)
 
 # 1-2 Espresso 4200을 인덱스1에 추가하라
 new_row = pd.DataFrame([['Espresso', 4200]], columns=menu1.columns, index=[1])
-menu1 = pd.concat([menu1.iloc[:1], new_row, menu1.iloc[1:]])
+menu1 = pd.concat([menu1.iloc[:1], new_row, menu1.iloc[1:]], ignore_index=True)
 
 # 1-3 Green tea 3800 인덱스 6에 추가하라
 menu1.loc[6] = ['Green tea', 3800]
